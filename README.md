@@ -27,7 +27,7 @@ A small language model (24.5M parameters) trained on the TinyStories dataset tha
 | **Grammar Score** | 8+/10 | **8.8-10/10** (with post-processing) | ✅ Exceeded |
 | **Perplexity** | <20 | **15.7** | ✅ Excellent |
 | **Articles per Story** | ~10 | **9 average** | ✅ Optimal |
-| **Training Time** | <48h | **~35 hours** (RTX 5090) | ✅ Met |
+| **Training Time** | <48h | **~3 hours** (RTX ***) | ✅ Met |
 
 **Overall Grade:** A (95/100) - Production Ready
 
